@@ -1,1 +1,5 @@
-# funcionesEnPy
+# Funciones en Py
+programas de los cursos de la uni
+
+**Alumno:** Jose Flores Garcia  
+**Materia:** LOGICA DE PROGRAMACION 2026B
